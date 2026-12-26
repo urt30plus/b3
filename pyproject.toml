@@ -9,8 +9,8 @@ dependencies = []
 [dependency-groups]
 dev = [
     "mockito>=2.0.4",
-    "mypy>=2.4.1",
-    "prek>=0.6.1",
+    "mypy>=2.5.0",
+    "prek>=0.6.2",
     "pytest>=9.2.0",
 ]
 
